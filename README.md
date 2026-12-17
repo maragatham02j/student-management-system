@@ -1,13 +1,13 @@
-# Library Management System
+# Student Management System
 
-A responsive web app to catalogue books and track issue/return, built with HTML, CSS and vanilla JavaScript.
+A responsive web app to manage student records, built with HTML, CSS and vanilla JavaScript.
 
 ## Features
-- Add and delete books with duplicate ISBN check
-- Issue books to members with a 14-day due date
-- Return books and track overdue loans
-- Search by title, author or ISBN, and filter by status
-- Live stats: total, available, issued, overdue
+- Add, edit and delete students
+- Search by name, roll number or course
+- Live stats: total students, average marks, top scorer
+- Duplicate roll number check
+- Export records to CSV
 - Data saved in the browser (localStorage)
 - Light and dark mode support
 
